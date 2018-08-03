@@ -7,6 +7,8 @@ This page is an instruction for [ORTHOSCOPE](https://fish-evol.unit.oist.jp/yura
 ## Query seqences: Inoue et al.
 Query seqeunces from genes with known function.
 
+---
+
 | Actinopterygii | Vertebrata | Deuterostomia | Protostomia |
 :---: | :---: | :---: | :---:
 | PLCB1* | ALDH1A | Bra | Bra |
