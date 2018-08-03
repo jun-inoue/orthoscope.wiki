@@ -17,14 +17,14 @@ Query seqeunces from genes with known function.
 | [Queries][t1-1] | [Queries][t1-2] | [Queries][t1-3] | [Queries][t1-4] |
 | [Result][t1-5] | [Result][t1-6] | [Result][t1-7] | [Result][t1-8] |
 
-[t1-1]:images/ActinopterygianPLCB1.txt.tar.gz
-[t1-2]:images/VertebrateALDH1A.txt.tar.gz
-[t1-3]:images/DeuterostomeBra.txt.tar.gz
-[t1-4]:images/ProtostomeBra.txt.tar.gz
-[t1-5]:images/ActinopterygianPLCB1.tar.gz
-[t1-6]:images/VertebrateALDH1A.tar.gz
-[t1-7]:images/DeuterostomeBra.tar.gz
-[t1-8]:images/ProtostomeBra.tar.gz  
+[t1-1]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/ActinopterygianPLCB1.txt.tar.gz
+[t1-2]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/VertebrateALDH1A.txt.tar.gz
+[t1-3]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/DeuterostomeBra.txt.tar.gz
+[t1-4]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/ProtostomeBra.txt.tar.gz
+[t1-5]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/ActinopterygianPLCB1.tar.gz
+[t1-6]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/VertebrateALDH1A.tar.gz
+[t1-7]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/DeuterostomeBra.tar.gz
+[t1-8]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/ProtostomeBra.tar.gz  
 
 #         
 Query sequence collectoin from assemble database*
@@ -56,18 +56,18 @@ blastdbcmd -db longest_orfs.cds -dbtype nucl -entry_batch queryIDs.txt -out 020_
 | Actin | [4queries.txt][t2-5] | [4querist.txt][t2-6] | [7queries.txt][t2-7] | [9queries.txt][t2-8] |
 | MHC | [4queries.txt][t2-9] | [10queries.txt][t2-10] | [6queries.txt][t2-11] | [2queries.txt][t2-12] |
 
-[t2-1]:images/Actinopterygii_Bra3queries.txt.tar.gz
-[t2-2]:images/Vertebrata_Bra6queries.txt.tar.gz
-[t2-3]:images/Deuterostomia_Bra6queries.txt.tar.gz
-[t2-4]:images/Protostomia_Bra3queries.txt.tar.gz
-[t2-5]:images/Actinopterygii_Actin_4queries.txt.tar.gz
-[t2-6]:images/Vertebrate_Actin_4queries.txt.tar.gz
-[t2-7]:images/Deuterostomia_Actin_7queries.txt.tar.gz
-[t2-8]:images/Protostomia_Actin_9queries.txt.tar.gz
-[t2-9]:images/Actinopterygii_MHC_4queries.txt.tar.gz
-[t2-10]:images/Vertebrate_MHC_10queries.txt.tar.gz
-[t2-11]:images/Deuterostomia_MHC6spp.txt.tar.gz
-[t2-12]:images/Protostomia_MHC.txt.tar.gz
+[t2-1]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Actinopterygii_Bra3queries.txt.tar.gz
+[t2-2]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Vertebrata_Bra6queries.txt.tar.gz
+[t2-3]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Deuterostomia_Bra6queries.txt.tar.gz
+[t2-4]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Protostomia_Bra3queries.txt.tar.gz
+[t2-5]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Actinopterygii_Actin_4queries.txt.tar.gz
+[t2-6]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Vertebrate_Actin_4queries.txt.tar.gz
+[t2-7]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Deuterostomia_Actin_7queries.txt.tar.gz
+[t2-8]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Protostomia_Actin_9queries.txt.tar.gz
+[t2-9]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Actinopterygii_MHC_4queries.txt.tar.gz
+[t2-10]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Vertebrate_MHC_10queries.txt.tar.gz
+[t2-11]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Deuterostomia_MHC6spp.txt.tar.gz
+[t2-12]:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/Protostomia_MHC.txt.tar.gz
 
 <br />
 
@@ -92,7 +92,7 @@ Case 2: Query seqeunce is not present in ORTHOSCOPE database
 ---
 ## Species tree hypothesis
 
-![species tree](images/Metazoa.tre.jpg)
+![species tree](https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/SpeciesTreeHypothesis.tre.tar)
 
 The tree file can be modifed using [TreeGraph2](http://treegraph.bioinfweb.info/).
 
