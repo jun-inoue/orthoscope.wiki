@@ -1,5 +1,5 @@
 # ORTHOSCOPE: instruction
-This page is an instruction for [orthoscope](https://fish-evol.unit.oist.jp/yurai/index.html).
+This page is an instruction for [orthoscope](https://fish-evol.unit.oist.jp/orthoscope/index.html).
 
 ---
 
