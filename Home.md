@@ -1,5 +1,5 @@
 # ORTHOSCOPE: instruction
-This page is an instruction for <a href="https://fish-evol.unit.oist.jp/orthoscope/index.html" target="_blank"”>orthoscope</a>.
+This page is an instruction for <a href="https://fish-evol.unit.oist.jp/orthoscope/index.html" target="_blank">orthoscope</a>.
 
 ---
 
