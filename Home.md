@@ -92,7 +92,7 @@ Case 2: Query seqeunce is not present in ORTHOSCOPE database
 ---
 ## Species tree hypothesis
 
-[species tree](attach:https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/SpeciesTreeHypothesis.tre.tar)
+[species tree](https://github.com/jun-inoue/orthoscope/tree/master/tarfiles/SpeciesTreeHypothesis.tre.tar.gz)
 
 The tree file can be modifed using [TreeGraph2](http://treegraph.bioinfweb.info/).
 
