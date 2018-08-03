@@ -8,7 +8,7 @@ This page is an instruction for <a href="https://fish-evol.unit.oist.jp/orthosco
 
 ---
 
-## Query seqences: Inoue et al.
+## Case studies in Inoue and Satoh.
 Query seqeunces from genes with known function.
 
 | Actinopterygii | Vertebrata | Deuterostomia | Protostomia |
