@@ -47,27 +47,6 @@ blastp -query query.txt -db longest_orfs.pep -num_alignments 10 -evalue 1e-12 -o
 ```
 blastdbcmd -db longest_orfs.cds -dbtype nucl -entry_batch queryIDs.txt -out 020_out.txt
 ```
----
-## Query seqences: example
-
-|   | Actinopterygii | Vertebrata | Deuterostomia | Protostomia |
-| :---: | :---: | :---: | :---: | :---:
-| Bra | [3queries.txt][t2-1] | [6queries.txt][t2-2] | [6queries.txt][t2-3] | [3queries.txt][t2-4] |
-| Actin | [4queries.txt][t2-5] | [4querist.txt][t2-6] | [7queries.txt][t2-7] | [9queries.txt][t2-8] |
-| MHC | [4queries.txt][t2-9] | [10queries.txt][t2-10] | [6queries.txt][t2-11] | [2queries.txt][t2-12] |
-
-[t2-1]:http://fish-evol.unit.oist.jp/orthoscope/examples/Actinopterygii_Bra3queries.txt.tar.gz
-[t2-2]:http://fish-evol.unit.oist.jp/orthoscope/examples/Vertebrata_Bra6queries.txt.tar.gz
-[t2-3]:http://fish-evol.unit.oist.jp/orthoscope/examples/Deuterostomia_Bra6queries.txt.tar.gz
-[t2-4]:http://fish-evol.unit.oist.jp/orthoscope/examples/Protostomia_Bra3queries.txt.tar.gz
-[t2-5]:http://fish-evol.unit.oist.jp/orthoscope/examples/Actinopterygii_Actin_4queries.txt.tar.gz
-[t2-6]:http://fish-evol.unit.oist.jp/orthoscope/examples/Vertebrate_Actin_4queries.txt.tar.gz
-[t2-7]:http://fish-evol.unit.oist.jp/orthoscope/examples/Deuterostomia_Actin_7queries.txt.tar.gz
-[t2-8]:http://fish-evol.unit.oist.jp/orthoscope/examples/Protostomia_Actin_9queries.txt.tar.gz
-[t2-9]:http://fish-evol.unit.oist.jp/orthoscope/examples/Actinopterygii_MHC_4queries.txt.tar.gz
-[t2-10]:http://fish-evol.unit.oist.jp/orthoscope/examples/Vertebrate_MHC_10queries.txt.tar.gz
-[t2-11]:http://fish-evol.unit.oist.jp/orthoscope/examples/Deuterostomia_MHC6spp.txt.tar.gz
-[t2-12]:http://fish-evol.unit.oist.jp/orthoscope/examples/Protostomia_MHC.txt.tar.gz
 
 <br />
 
