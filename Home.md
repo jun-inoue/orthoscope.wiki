@@ -67,7 +67,7 @@ blastdbcmd -db longest_orfs.cds -dbtype nucl -entry_batch queryIDs.txt -out 020_
 [t2-12]:https://fish-evol.unit.oist.jp/yurai/examples/Protostomia_MHC.txt.tar.gz
 
 ## Analysis group
-![analisis group](images/analysisGroup.jpg)
+![analisis group](https://github.com/wiki/jun-inoue/orthoscope/images/analysisGroup.jpg)
 
 ## Upload files
 Contents
