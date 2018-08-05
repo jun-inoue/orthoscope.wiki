@@ -56,7 +56,7 @@ blastdbcmd -db longest_orfs.cds -dbtype nucl -entry_batch queryIDs.txt -out 020_
 
 ---
 ## Upload files
-Contents
+cDNA sequence
 
 ![file format](images/UplodFile.jpg)
 
