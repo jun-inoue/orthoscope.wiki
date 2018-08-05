@@ -73,7 +73,7 @@ Case 2: Query seqeunce is not present in the ORTHOSCOPE database
 
 Our hypothetical species tree can be downloaded from [here](http://fish-evol.unit.oist.jp/orthoscope/examples/SpeciesTreeHypothesis.tre.tar.gz).
 
-The tree file can be modifed using [TreeGraph2](http://treegraph.bioinfweb.info/).
+Your tree file can be modifed using [TreeGraph2](http://treegraph.bioinfweb.info/).
 
 ![treegraph2](images/treeGraph2.jpg)
 
