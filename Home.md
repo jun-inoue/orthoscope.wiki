@@ -111,7 +111,7 @@ Mac only
 ```
 ./100_estimate2ndTree.py
 ```
-5. ML tree is saved is 200_RAxMLtree_Exc3rd.pdf.
+5. ML tree is saved in 200_RAxMLtree_Exc3rd.pdf.
 
 ![ML tree](images/200_RAxMLtree_Exc3rd.jpg)
 
