@@ -127,7 +127,7 @@ Supported | Supported | 11.0 or later | Not supported
 
 ---
 ## Citation
-ORTHOSCOPE: an automatic web tool for phylogenetically inferring bilaterian orthogroups with user-selected taxa. Submitted.
+Jun Inoue, Noriyuki Satoh. ORTHOSCOPE: an automatic web tool for phylogenetically inferring bilaterian orthogroups with user-selected taxa. Submitted.
 
 ---
 Previous versions: 
