@@ -60,11 +60,11 @@ cDNA sequence
 
 ![file format](images/UplodFile.jpg)
 
-Case 1: Query seqeunce is present in ORTHOSCOPE database
+Case 1: Query seqeunce is present in the ORTHOSCOPE database
 
 ![registered sequence search](images/example1.jpg)
 
-Case 2: Query seqeunce is not present in ORTHOSCOPE database
+Case 2: Query seqeunce is not present in the ORTHOSCOPE database
 
 ![unregistered sequence search](images/yourOwnSequence.jpg)
 
