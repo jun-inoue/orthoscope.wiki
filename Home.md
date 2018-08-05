@@ -127,7 +127,7 @@ Supported | Supported | 11.0 or later | Not supported
 
 ---
 ## Citation
-Inoue J. and Satoh N. ORTHOSCOPE: an automatic web tool of analytical pipeline for ortholog identification using a species tree. in prep.
+ORTHOSCOPE: an automatic web tool for phylogenetically inferring bilaterian orthogroups with user-selected taxa. Submitted.
 
 ---
 Previous versions: 
