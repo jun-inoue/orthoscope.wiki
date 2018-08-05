@@ -30,7 +30,7 @@ Query seqeunces from genes with known function.
 Query sequence collectoin from assemble database*
 
 1. Download Coregonus lavaretus TSA file ([GFIG00000000.1](https://www.ncbi.nlm.nih.gov/nuccore/GFIG00000000.1)) form NCBI.
-2. Translate raw sequences into amino acid and cDNA sequences using [TrandDecoder](https://github.com/TransDecoder/TransDecoder/wiki).
+2. Translate raw sequences into amino acid and cDNA sequences using [TransDecoder](https://github.com/TransDecoder/TransDecoder/wiki).
 ```
     ./TransDecoder.LongOrfs -t GFIG01.1.fsa_nt
 ```
