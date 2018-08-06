@@ -83,7 +83,7 @@ The tree file can be modifed using [TreeGraph2](http://treegraph.bioinfweb.info/
 
 ---
 ## Alignment
-![sequence alignment](images/Aligned-site_rateA.jpg)
+![sequence alignment](https://github.com/jun-inoue/orthoscope/wiki/images/Aligned-site_rateA.jpg)
 
 ---
 ## Tree search
